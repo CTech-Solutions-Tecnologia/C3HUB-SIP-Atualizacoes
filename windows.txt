@@ -1,0 +1,5 @@
+versao=3.23.7.7
+arquivo=https://github.com/CTech-Solutions-Tecnologia/C3HUB-SIP-Atualizacoes/releases/download/windows-3.23.7.7/C3HUB-SIP-Instalador-3.23.7.7.exe
+sha256=5426d16ca9c6f4957ba158aef9f63e6574db1e60e4ac0bd70b36fb8cc457b599
+novidades=Ligar disca no primeiro clique, o app mostra o motivo quando a ligação não sai, histórico de chamadas novo e gravação corrigida.
+assinatura=uEnUCy7VgnFCpwagNPCWDdC/6GRK3nZ83VLR1fFOxRL5GVH8VEdlsjCTWwMiZlUUWP61G39U/endR+WcfnA6CA==

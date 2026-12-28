@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>C3HUB SIP</title>
+    <item>
+      <title>26.4.2.4</title>
+      <pubDate>Mon, 28 Dec 2026 20:51:02 -0000</pubDate>
+      <sparkle:version>143</sparkle:version>
+      <sparkle:shortVersionString>26.4.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Histórico de chamadas novo, aviso quando a gravação é salva, atualização automática e suporte a Mac com processador Intel.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/CTech-Solutions-Tecnologia/C3HUB-SIP-Atualizacoes/releases/download/mac-26.4.2.4/C3HUB-SIP-26.4.2.4.dmg" length="18790196" type="application/octet-stream" sparkle:edSignature="6ldtVbaXL6GbYKwccACCIPF90oc11jrUydVWGdMUiYwkE/aL73WzRXHfcGFBL2aGQrwL5pdoOqGJrZLPd+1/Cg=="/>
+    </item>
+  </channel>
+</rss>
